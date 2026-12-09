@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TapSlice Beta for Windows</title>
-<meta name="description" content="Download the TapSlice beta for Windows. Easy 3D printing for the Flashforge AD5X.">
+<title>TapSlice Beta for Windows and Android</title>
+<meta name="description" content="Download the TapSlice beta for Windows and Android. Easy 3D printing for the Flashforge AD5X.">
 <style>
   body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #17211e; background: #f2f4f3; margin: 0; }
   main { max-width: 680px; margin: 0 auto; padding: 40px 22px 64px; }
@@ -27,7 +27,7 @@
 <body>
 <main>
 <span class="tag">Beta test version</span>
-<h1>TapSlice Beta for Windows</h1>
+<h1>TapSlice Beta</h1>
 <p class="date">Easy 3D printing for the Flashforge AD5X. Pick a model, pick a color, tap Print.</p>
 
 <p>This is an early test version of TapSlice, offered free so people can try it and tell us what works and what does not. It is not finished. Please read the beta terms below before you download.</p>
@@ -35,14 +35,17 @@
 <div class="box">
   <label class="agree"><input type="checkbox" id="ok"> <span>I have read the beta terms on this page and I agree to them.</span></label>
   <a class="dl" id="dl" href="https://github.com/unpluggeddesignsscheduling-hue/tapslice-privacy/releases/download/beta/TapSlice-Setup.4.exe" aria-disabled="true" role="button">Download TapSlice Beta for Windows</a>
-  <p class="small" id="hint" style="margin:10px 0 0">Tick the box above to turn on the download.</p>
+  <p class="small" id="hint" style="margin:10px 0 0">Tick the box above to turn on the downloads.</p>
   <p class="small" style="margin:10px 0 0">Windows 10 or 11, 64-bit. About 122 MB. Test version 0.29.</p>
+  <a class="dl" id="dl2" href="TapSlice-beta.apk" download="TapSlice-beta.apk" aria-disabled="true" role="button">Download TapSlice Beta for Android</a>
+  <p class="small" style="margin:10px 0 0">Android 8 or newer, phones and tablets, including Fire tablets. About 17 MB. Test version 0.32.</p>
 </div>
 
 <h2>Before you install</h2>
 <ul>
 <li>Windows may show a blue "Windows protected your PC" notice, because this test version is not yet signed. If you want to continue, choose More info, then Run anyway. Only do this for a file you downloaded from this page.</li>
-<li>Your computer and your printer need to be on the same Wi-Fi network, and the printer's LAN Only mode must be on.</li>
+<li>On Android, the app is not from an app store, so the device will ask before installing it. Open the downloaded file, and if asked, allow your browser to install apps for this one time. If an older TapSlice test version is already on the device, uninstall it first.</li>
+<li>Your computer, phone or tablet and your printer need to be on the same Wi-Fi network, and the printer's LAN Only mode must be on.</li>
 <li>You can look around first with the built-in demo. It uses a pretend printer, so nothing real is printed.</li>
 </ul>
 
@@ -73,10 +76,10 @@
 </main>
 <script>
 (function () {
-  var ok = document.getElementById('ok'), dl = document.getElementById('dl'), hint = document.getElementById('hint');
-  function paint() { dl.setAttribute('aria-disabled', ok.checked ? 'false' : 'true'); hint.hidden = ok.checked; }
+  var ok = document.getElementById('ok'), dl = document.getElementById('dl'), dl2 = document.getElementById('dl2'), hint = document.getElementById('hint');
+  function paint() { dl.setAttribute('aria-disabled', ok.checked ? 'false' : 'true'); dl2.setAttribute('aria-disabled', ok.checked ? 'false' : 'true'); hint.hidden = ok.checked; }
   ok.addEventListener('change', paint);
-  dl.addEventListener('click', function (e) { if (!ok.checked) { e.preventDefault(); hint.hidden = false; ok.focus(); } });
+  [dl, dl2].forEach(function (b) { b.addEventListener('click', function (e) { if (!ok.checked) { e.preventDefault(); hint.hidden = false; ok.focus(); } }); });
   paint();
 })();
 </script>
