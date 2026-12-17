@@ -4,8 +4,8 @@
   "message": "",
   "url": "",
   "button": "",
-  "latest_code": 43,
-  "latest_name": "0.48",
+  "latest_code": 44,
+  "latest_name": "0.49",
   "apk": "https://unpluggeddesignsscheduling-hue.github.io/tapslice-privacy/TapSlice-beta.apk",
-  "notes": "The percentage keeps moving while supports are worked out, and if it takes too long you can finish without them."
+  "notes": "Fixes big models getting stuck partway through (around 39%) on some phones."
 }
