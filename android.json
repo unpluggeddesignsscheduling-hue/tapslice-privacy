@@ -4,8 +4,8 @@
   "message": "",
   "url": "",
   "button": "",
-  "latest_code": 45,
-  "latest_name": "0.50",
+  "latest_code": 46,
+  "latest_name": "0.51",
   "apk": "https://unpluggeddesignsscheduling-hue.github.io/tapslice-privacy/TapSlice-beta.apk",
-  "notes": "Big models no longer get stuck around 39% on some phones, and a Copy details button appears if a slice is slow."
+  "notes": "Faster prints: speeds now close to Flashforge's own AD5X settings, so print times are about half what they were."
 }
