@@ -4,8 +4,8 @@
   "message": "",
   "url": "",
   "button": "",
-  "latest_code": 42,
-  "latest_name": "0.47",
+  "latest_code": 43,
+  "latest_name": "0.48",
   "apk": "https://unpluggeddesignsscheduling-hue.github.io/tapslice-privacy/TapSlice-beta.apk",
-  "notes": "Lay it flat now works on a flat side at any angle."
+  "notes": "The percentage keeps moving while supports are worked out, and if it takes too long you can finish without them."
 }
