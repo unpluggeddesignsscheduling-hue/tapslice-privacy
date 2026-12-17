@@ -4,8 +4,8 @@
   "message": "",
   "url": "",
   "button": "",
-  "latest_code": 44,
-  "latest_name": "0.49",
+  "latest_code": 45,
+  "latest_name": "0.50",
   "apk": "https://unpluggeddesignsscheduling-hue.github.io/tapslice-privacy/TapSlice-beta.apk",
-  "notes": "Fixes big models getting stuck partway through (around 39%) on some phones."
+  "notes": "Big models no longer get stuck around 39% on some phones, and a Copy details button appears if a slice is slow."
 }
