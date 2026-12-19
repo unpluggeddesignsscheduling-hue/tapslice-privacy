@@ -4,8 +4,8 @@
   "message": "",
   "url": "",
   "button": "",
-  "latest_code": 46,
-  "latest_name": "0.51",
+  "latest_code": 47,
+  "latest_name": "0.52",
   "apk": "https://unpluggeddesignsscheduling-hue.github.io/tapslice-privacy/TapSlice-beta.apk",
-  "notes": "Faster prints: speeds now close to Flashforge's own AD5X settings, so print times are about half what they were."
+  "notes": "Works better on Chromebooks: printer search tries the usual home network ranges, and explains how to type the printer's address if it still can't find it."
 }
